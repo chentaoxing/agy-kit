@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "language": "ja",
   "label": "日本語",
   "note": "Full coverage aligned to zh-CN (355 keys). Machine-assisted, not reviewed by a native speaker. Proper nouns, key names, units and user-installed skill descriptions are left English. Pull requests welcome.",
@@ -358,7 +358,19 @@
     "Search, read, draft, and send emails in Gmail.": "Gmail でメールの検索、閲覧、起草、送信。",
     "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud.": "Android、Chrome、Gemini、Google Cloud など Google の開発者プラットフォームで構築。",
     "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.": "Firebase のバックエンド、AI、運用基盤を使って、ユーザーに愛されるモダンアプリをプロトタイプ、構築、実行します。",
-    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "チームとエージェント向けのプロダクト開発システム。Antigravity から Linear ワークスペースの課題、プロジェクト、ドキュメントを管理します。"
+    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "チームとエージェント向けのプロダクト開発システム。Antigravity から Linear ワークスペースの課題、プロジェクト、ドキュメントを管理します。",
+    "One last thing before getting started…": "始める前の最後のお願い…",
+    "A few things to know, and a couple settings to review.": "知っておいていただきたい点と、確認いただきたい設定がいくつかあります。",
+    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won't show you ads or let advertisers influence what Antigravity says.": "設定とマーケットプレイスで、エージェント、プラグイン、製品にわたる体験をカスタマイズできます。広告を表示したり、広告主が Antigravity の回答に影響を与えることはしません。",
+    "Automated safeguards help to protect your conversations from insecure or unsafe content. That being said, users should be aware of potential agentic risks, including data exfiltration.": "自動的な安全策により、会話を安全でないコンテンツから保護するのに役立ちます。とはいえ、データ漏洩など、エージェントに起因する潜在的なリスクにご留意ください。",
+    "Antigravity's agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity のエージェントは強力であり、従来より優れ、より速く多くの作業をこなせますが、エージェントが実行した操作は必ず確認してください。",
+    "Allow Google to collect and use your Interactions data, subject to the": "Google があなたのインタラクションデータを収集・使用することを、次に従って許可します：",
+    "Google Antigravity Terms of Service": "Google Antigravity 利用規約",
+    "and": "と",
+    ". You can control this from your settings at any point.": "。これはいつでも設定で管理できます。",
+    "Sign up for newsletters, tips and tricks, and other notifications about Antigravity.": "Antigravity に関するニュースレター、コツやテクニック、その他のお知らせを登録する。",
+    "Search Settings": "設定を検索",
+    "Auto needs the terminal sandbox, which isn't available on this host.": "自動（Auto）にはターミナルサンドボックスが必要ですが、このホストでは利用できません。"
   },
   "prefixes": [
     {

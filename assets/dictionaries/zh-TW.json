@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "language": "zh-TW",
   "label": "繁體中文",
   "note": "Full coverage aligned to zh-CN (355 keys). Machine-assisted, not reviewed by a native speaker. Proper nouns, key names, units and user-installed skill descriptions are left English. Pull requests fixing terminology welcome.",
@@ -358,7 +358,19 @@
     "Search, read, draft, and send emails in Gmail.": "在 Gmail 中搜尋、閱讀、起草與傳送郵件。",
     "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud.": "基於 Google 的開發平台建置，包括 Android、Chrome、Gemini 與 Google Cloud。",
     "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.": "透過 Firebase 的後端、AI 與維運基礎設施，快速原型、建置並執行使用者喜愛的現代應用程式。",
-    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "面向團隊與智慧代理的產品開發系統。在 Antigravity 中管理你 Linear 工作區裡的議題、專案與文件。"
+    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "面向團隊與智慧代理的產品開發系統。在 Antigravity 中管理你 Linear 工作區裡的議題、專案與文件。",
+    "One last thing before getting started…": "開始前的最後一件事……",
+    "A few things to know, and a couple settings to review.": "有幾項須知，以及幾個待確認的設定。",
+    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won't show you ads or let advertisers influence what Antigravity says.": "在設定和市集裡，圍繞智慧代理、外掛與產品自訂你的體驗。我們不會顯示廣告，也不會讓廣告主影響 Antigravity 的回答。",
+    "Automated safeguards help to protect your conversations from insecure or unsafe content. That being said, users should be aware of potential agentic risks, including data exfiltration.": "自動化安全防護有助於保護你的對話免受不安全或不當內容的影響。但使用者仍需注意潛在的智慧代理風險，包括資料外洩。",
+    "Antigravity's agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity 的智慧代理很強大，能幫你以更好、更快的方式完成更多工作，但仍請務必核實智慧代理所執行的操作。",
+    "Allow Google to collect and use your Interactions data, subject to the": "允許 Google 收集並使用你的互動資料，須遵守其",
+    "Google Antigravity Terms of Service": "Google Antigravity 服務條款",
+    "and": "和",
+    ". You can control this from your settings at any point.": "。你可以隨時在設定中管理此項。",
+    "Sign up for newsletters, tips and tricks, and other notifications about Antigravity.": "訂閱關於 Antigravity 的新聞、技巧與其他通知。",
+    "Search Settings": "搜尋設定",
+    "Auto needs the terminal sandbox, which isn't available on this host.": "自動（Auto）模式需要終端機沙箱，而本主機不支援。"
   },
   "prefixes": [
     {

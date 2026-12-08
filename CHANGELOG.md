@@ -2,25 +2,33 @@
 
 All notable changes to agy-kit are documented here.
 
-## [Unreleased]
+## [0.1.1] - 2026-12-09
 
+- **Verified against App v2.39.0** (after an in-app auto-update) and refreshed the dictionary
+  for it. The update added a first-run consent screen ("One last thing before getting
+  started…") plus a few casing/wording drifts; **zh-CN grew to 367 entries (v9)** and every
+  locale was realigned to the same 367 keys. New strings: the consent heading + intro, the
+  three feature blurbs ("Optimized for you" / "Built to help, not hurt" / "You are in
+  control" descriptions), the data-collection consent sentence (incl. its link-split
+  fragments and the standalone "and"), the newsletter opt-in, `Search Settings` (capital
+  variant) and the reworded terminal-sandbox note.
 - **All interface languages brought to full parity with zh-CN**: `zh-TW`, `ja`, `ko` and
-  `vi` now carry the **same 355 keys** (previously 48–50), each with its own localized
+  `vi` now carry the **same 367 keys** (previously 48–50), each with its own localized
   rules and prefixes, generated aligned to the zh-CN key order so nothing falls through to
   English. Machine-assisted and not reviewed by native speakers — terminology PRs welcome.
 - **Kit-chrome labels localized too**: the in-app language row, the usage meter and the
   projects section now render in all five languages (previously only zh-CN had them;
   every other locale fell back to English).
-- **zh-CN dictionary grown to 355 entries (v8)**, swept screen-by-screen against the live
-  app (Settings tree, top-bar menus, Automations, Plugins/Customizations). Added the
-  remaining Appearance items (`Chat Layout`, `Conversation width` + `Narrow / Wide / Fill`,
-  `Screen reader mode`, `Context and quota indicator`, `Accessibility`), the Models page
-  (`API Keys`, `Gemini API Key`, `Enter API key`, `Your plan:`, `Gemini Models`,
-  `Weekly Limit Remaining`), the Conversations page header + token-breakdown help, the
-  Customizations chrome (`Marketplace`, `Installed`, `Featured`, `Details`,
-  `Search customizations…`), the Automations empty-state buttons, the top-bar menu items
-  (`Create Project`, `Command Palette`, `Check for Updates`, `Version …` via a prefix), and
-  Google's built-in integration-catalog descriptions.
+- **zh-CN dictionary swept screen-by-screen against the live app** (Settings tree, top-bar
+  menus, Automations, Plugins/Customizations): added the Appearance items (`Chat Layout`,
+  `Conversation width` + `Narrow / Wide / Fill`, `Screen reader mode`,
+  `Context and quota indicator`, `Accessibility`), the Models page (`API Keys`,
+  `Gemini API Key`, `Enter API key`, `Your plan:`, `Gemini Models`, `Weekly Limit Remaining`),
+  the Conversations page header + token-breakdown help, the Customizations chrome
+  (`Marketplace`, `Installed`, `Featured`, `Details`, `Search customizations…`), the
+  Automations empty-state buttons, the top-bar menu items (`Create Project`,
+  `Command Palette`, `Check for Updates`, `Version …` via a prefix), and Google's built-in
+  integration-catalog descriptions.
 - **Known English left on purpose**: product/brand names, file paths, hex colours, key names,
   units, relative times, and user-installed skill descriptions. Also strings that React splits
   across inline styled spans/links — the `No {noun} yet` empty states and the Google AI Studio

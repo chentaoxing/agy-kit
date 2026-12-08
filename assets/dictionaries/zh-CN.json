@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "language": "zh-CN",
   "label": "简体中文",
   "note": "Reference locale, harvested from the running Antigravity App v2.38.0 (home, sidebar, composer, the full Settings tree, the top-bar menus, Automations and the Plugins/Customizations pages) and proofread. App chrome is translated: section headers, labels, toggle values, menu items, empty states, placeholders and their help/description sentences, plus Google's built-in integration-catalog descriptions (Google Docs/Sheets/... , Firebase, Linear). Intentionally left English (safe fallback): proper nouns and product names (Antigravity, Google, Gemini, Google Docs/Sheets/Slides/Drive/Calendar/Gmail, Firebase, Linear, Build with Google, Android, Chrome, Google Cloud), file paths, hex colours, key names (Enter/Ctrl), units (px, %, tokens), relative times (3mo), and the free-form descriptions of user-installed skills (user content, not app UI). Strings split by inline styled spans/links (e.g. the 'No {noun} yet' empty states, the Google AI Studio key sentence) are left whole-English because node-level matching cannot compose them cleanly. Extend with tools/collect-strings.js.",
@@ -378,7 +378,20 @@
     "Search, read, draft, and send emails in Gmail.": "在 Gmail 中搜索、阅读、起草和发送邮件。",
     "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud.": "基于 Google 的开发者平台构建，包括 Android、Chrome、Gemini 和 Google Cloud。",
     "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.": "借助 Firebase 的后端、AI 与运维基础设施，快速原型、构建并运行用户喜爱的现代应用。",
-    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "面向团队与智能体的产品开发系统。在 Antigravity 中管理你 Linear 工作区里的议题、项目与文档。"
+    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "面向团队与智能体的产品开发系统。在 Antigravity 中管理你 Linear 工作区里的议题、项目与文档。",
+
+    "One last thing before getting started…": "开始前的最后一件事……",
+    "A few things to know, and a couple settings to review.": "有几项须知，以及几个待确认的设置。",
+    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won't show you ads or let advertisers influence what Antigravity says.": "在设置和插件市场中，围绕智能体、插件和产品自定义你的体验。我们不会展示广告，也不会让广告主影响 Antigravity 的回答。",
+    "Automated safeguards help to protect your conversations from insecure or unsafe content. That being said, users should be aware of potential agentic risks, including data exfiltration.": "自动化安全防护有助于保护你的对话免受不安全或不当内容的影响。但用户仍需注意潜在的智能体风险，包括数据外泄。",
+    "Antigravity's agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Antigravity 的智能体很强大，能帮你以更好、更快的方式完成更多工作，但仍请务必核实智能体所执行的操作。",
+    "Allow Google to collect and use your Interactions data, subject to the": "允许 Google 收集并使用你的互动数据，须遵守其",
+    "Google Antigravity Terms of Service": "Google Antigravity 服务条款",
+    "and": "和",
+    ". You can control this from your settings at any point.": "。你可以随时在设置中管理此项。",
+    "Sign up for newsletters, tips and tricks, and other notifications about Antigravity.": "订阅关于 Antigravity 的新闻、技巧与其他通知。",
+    "Search Settings": "搜索设置",
+    "Auto needs the terminal sandbox, which isn't available on this host.": "自动（Auto）模式需要终端沙箱，而本机不支持。"
   },
   "prefixes": [
     { "from": "Where the agent runs, current: ", "to": "智能体运行位置：" },

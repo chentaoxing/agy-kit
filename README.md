@@ -54,7 +54,7 @@ both, plus adds a context/usage meter.
 ## Requirements
 
 - Windows 10/11 (macOS/Linux not supported yet — see [Limitations](#limitations)).
-- The Antigravity desktop app installed (verified against **App v2.38.0**).
+- The Antigravity desktop app installed (verified against **App v2.38.0 and v2.39.0**).
 - To build from source: Rust 1.75+. Prebuilt binaries need nothing.
 
 ## Install
@@ -153,7 +153,7 @@ Pick the real labels, translate them, add to the dictionary, bump `version`, ope
 
 - **Windows only.** The launch hook and shortcut installer are Windows-specific;
   macOS/Linux need a different channel.
-- **Verified against App v2.38.0.** The i18n engine, the in-app language row and the
+- **Verified against App v2.38.0 and v2.39.0.** The i18n engine, the in-app language row and the
   credit-quota meter were checked live on the running app (translation persists across
   React re-renders; the meter reads `PlanStatus` correctly). The three features anchor to
   Antigravity's React + Zustand DOM (`agy-*` / Tailwind classes). Anchors are written

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "language": "vi",
   "label": "Tiếng Việt",
   "note": "Full coverage aligned to zh-CN (355 keys). Machine-assisted, not reviewed by a native speaker. Proper nouns, key names, units and user-installed skill descriptions are left English. Pull requests welcome.",
@@ -358,7 +358,19 @@
     "Search, read, draft, and send emails in Gmail.": "Tìm, đọc, soạn và gửi email trong Gmail.",
     "Build on Google's developer platforms, including Android, Chrome, Gemini, and Google Cloud.": "Xây dựng trên các nền tảng nhà phát triển của Google, gồm Android, Chrome, Gemini và Google Cloud.",
     "Prototype, build & run modern apps that users love with Firebase's backend, AI, and operational infrastructure.": "Nguyên mẫu, xây dựng và chạy các ứng dụng hiện đại mà người dùng yêu thích với backend, AI và hạ tầng vận hành của Firebase.",
-    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "Hệ thống phát triển sản phẩm cho các nhóm và agent. Quản lý issue, dự án và tài liệu trong không gian làm việc Linear của bạn từ Antigravity."
+    "The product development system for teams and agents. Manage issues, projects, and documents across your Linear workspace from Antigravity.": "Hệ thống phát triển sản phẩm cho các nhóm và agent. Quản lý issue, dự án và tài liệu trong không gian làm việc Linear của bạn từ Antigravity.",
+    "One last thing before getting started…": "Một điều cuối cùng trước khi bắt đầu…",
+    "A few things to know, and a couple settings to review.": "Một vài điều cần biết, và một vài cài đặt cần xem lại.",
+    "Customize your experience across the agent, plugins, and product from the settings and marketplace. We won't show you ads or let advertisers influence what Antigravity says.": "Tùy chỉnh trải nghiệm của bạn trên agent, plugin và sản phẩm từ phần cài đặt và chợ. Chúng tôi sẽ không hiển thị quảng cáo hay để nhà quảng cáo ảnh hưởng đến nội dung Antigravity nói ra.",
+    "Automated safeguards help to protect your conversations from insecure or unsafe content. That being said, users should be aware of potential agentic risks, including data exfiltration.": "Các biện pháp bảo vệ tự động giúp bảo vệ cuộc trò chuyện của bạn khỏi nội dung không an toàn. Mặc dù vậy, người dùng nên nhận thức được các rủi ro tiềm ẩn của agent, bao gồm rò rỉ dữ liệu.",
+    "Antigravity's agents are powerful and will help you get a lot done better and faster than before, but still make sure to verify the actions taken by the agent.": "Các agent của Antigravity rất mạnh và sẽ giúp bạn hoàn thành nhiều việc tốt hơn, nhanh hơn trước, nhưng vẫn hãy đảm bảo xác minh các hành động mà agent thực hiện.",
+    "Allow Google to collect and use your Interactions data, subject to the": "Cho phép Google thu thập và sử dụng dữ liệu Tương tác của bạn, theo",
+    "Google Antigravity Terms of Service": "Điều khoản dịch vụ của Google Antigravity",
+    "and": "và",
+    ". You can control this from your settings at any point.": ". Bạn có thể kiểm soát điều này từ cài đặt bất kỳ lúc nào.",
+    "Sign up for newsletters, tips and tricks, and other notifications about Antigravity.": "Đăng ký nhận bản tin, mẹo và thủ thuật, và các thông báo khác về Antigravity.",
+    "Search Settings": "Tìm kiếm cài đặt",
+    "Auto needs the terminal sandbox, which isn't available on this host.": "Auto cần hộp cát terminal, không khả dụng trên máy chủ này."
   },
   "prefixes": [
     {
