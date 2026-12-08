@@ -22,5 +22,5 @@ jobs:
           & $exe --help | Out-Null
           & $exe dict   | Out-Null
           & $exe locales | Out-Null
-          $d = Get-Content assets/dictionaries/zh-CN.json -Raw | ConvertFrom-Json
+          $d = Get-Content assets/dictionaries/zh-CN.json -Raw | ConvertFrom-Json -AsHashtable
           if ($d.entries.Count -lt 100) { throw "zh-CN dictionary looks truncated" }

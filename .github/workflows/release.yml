@@ -33,7 +33,7 @@ jobs:
           & $exe dict              | Out-Null
           & $exe locales           | Out-Null
           # dictionary must not look truncated
-          $d = Get-Content assets/dictionaries/zh-CN.json -Raw | ConvertFrom-Json
+          $d = Get-Content assets/dictionaries/zh-CN.json -Raw | ConvertFrom-Json -AsHashtable
           if ($d.entries.Count -lt 100) { throw "zh-CN dictionary looks truncated (only $($d.entries.Count) entries)" }
 
       - name: Assemble the portable folder
