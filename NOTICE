@@ -1,0 +1,33 @@
+agy-kit — provenance and notices
+========================================
+
+agy-kit is an independent, unofficial project. It is not affiliated with,
+endorsed by, or part of Google. "Antigravity" and "Google" are trademarks of
+Google LLC.
+
+No proprietary code or assets are shipped.
+
+- The English dictionary keys are the Antigravity desktop app's own UI labels,
+  read at runtime from the running window (home / sidebar / composer) of
+  Antigravity App v2.38.0 (Electron 44). Translated values (zh-CN, zh-TW, ja, ko,
+  vi) are original.
+- zh-CN was collected from the live app and proofread. zh-TW / ja / ko / vi are
+  machine-assisted core coverage and are NOT reviewed by native speakers; a pull
+  request fixing a term is welcome. Mark any additions of the same kind.
+
+Design lineage
+--------------
+
+This project is the Antigravity adaptation of the same runtime-overlay approach
+proven in the author's sibling projects:
+
+- chentaoxing/Copilot-kit  — the direct design parent (Rust, runtime overlay for
+  the GitHub Copilot desktop app). agy-kit is a separate project for a
+  different app (Electron, not Tauri/WebView2): same idea, different launch
+  channel, DOM, framework internals and licensing.
+- chentaoxing/Cline-kit    — the design parent of the whole runtime-overlay idea
+  (Node, for the Cline desktop app), and the source of the always-listed-project
+  sidebar concept and the context-meter approach.
+
+None of their code is copied; the architecture was re-derived for Electron +
+Antigravity's own `agy-*` React/Zustand DOM.

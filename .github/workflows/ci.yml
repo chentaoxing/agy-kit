@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build
+        run: cargo build --release
+      - name: Clippy (warnings are errors)
+        run: cargo clippy --release -- -D warnings
+      - name: Smoke test the CLI
+        shell: pwsh
+        run: |
+          $exe = "target/release/akit.exe"
+          & $exe --help | Out-Null
+          & $exe dict   | Out-Null
+          & $exe locales | Out-Null
+          $d = Get-Content assets/dictionaries/zh-CN.json -Raw | ConvertFrom-Json
+          if ($d.entries.Count -lt 100) { throw "zh-CN dictionary looks truncated" }

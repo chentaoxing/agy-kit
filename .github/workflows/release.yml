@@ -1,0 +1,71 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+  # so a maintainer can re-run the packaging without moving a tag
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to name the artifact (e.g. v0.1.0)"
+        required: true
+        default: "v0.1.0"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the release binary
+        run: cargo build --release
+
+      - name: Smoke test
+        shell: pwsh
+        run: |
+          $exe = "target/release/akit.exe"
+          if (-not (Test-Path $exe)) { throw "akit.exe was not produced" }
+          & $exe --help            | Select-String -Pattern "agy-kit" -SimpleMatch -Quiet | ForEach-Object { if (-not $_) { throw "--help did not mention agy-kit" } }
+          & $exe dict              | Out-Null
+          & $exe locales           | Out-Null
+          # dictionary must not look truncated
+          $d = Get-Content assets/dictionaries/zh-CN.json -Raw | ConvertFrom-Json
+          if ($d.entries.Count -lt 100) { throw "zh-CN dictionary looks truncated (only $($d.entries.Count) entries)" }
+
+      - name: Assemble the portable folder
+        shell: pwsh
+        run: |
+          $ref = "${{ github.event.inputs.version || github.ref_name }}"
+          $out = "agy-kit-$ref-win-x64"
+          New-Item -ItemType Directory -Path "$out/tools" -Force | Out-Null
+          Copy-Item -Force target/release/akit.exe $out
+          Copy-Item -Force akit.cmd, install.cmd, uninstall.cmd $out
+          Copy-Item -Force README.md, README.zh-CN.md, LICENSE, NOTICE, SECURITY.md, CHANGELOG.md $out
+          Copy-Item -Force tools/collect-strings.js "$out/tools"
+
+      - name: Zip it (forward-slash entries + a top-level folder, so Explorer extracts cleanly)
+        shell: pwsh
+        run: |
+          $ref = "${{ github.event.inputs.version || github.ref_name }}"
+          $dir = "agy-kit-$ref-win-x64"
+          $zip = "$dir.zip"
+          # CreateFromDirectory archives a folder's CONTENTS at the zip root, so wrap it in a
+          # throwaway parent first — that yields a single top-level folder inside the zip instead of
+          # files scattered on extract.
+          New-Item -ItemType Directory -Path "pkg" -Force | Out-Null
+          Move-Item -Force $dir "pkg/$dir"
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          if (Test-Path $zip) { Remove-Item $zip -Force }
+          [System.IO.Compression.ZipFile]::CreateFromDirectory((Resolve-Path pkg), (Join-Path (Get-Location) $zip))
+          Get-Item $zip | Select-Object Name,Length
+
+      - name: Upload the artifact to the release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: agy-kit-*-win-x64.zip
+          generate_release_notes: true

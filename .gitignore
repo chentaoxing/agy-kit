@@ -1,0 +1,7 @@
+node_modules/
+target/
+*.exe
+!tools/**/*.js
+strings.json
+*.log
+.DS_Store

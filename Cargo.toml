@@ -1,0 +1,21 @@
+[package]
+name = "agy-kit"
+version = "0.1.0"
+edition = "2021"
+description = "Enhancement kit for the Google Antigravity desktop app on Windows: UI locale packs (zh-CN), always-listed projects and a context/usage meter, via a runtime Electron/CDP overlay. No patched binary."
+license = "MIT"
+
+[[bin]]
+name = "akit"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tungstenite = "0.24"
+sha1_smol = "1"
+
+[profile.release]
+opt-level = 2
+lto = true
+strip = true
